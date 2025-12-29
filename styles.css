@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=M+PLUS+Rounded+1c&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+.header{
+    color:white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    margin: 20px 10px;
+}
+.logo{
+    font-family: "Montserrat", sans-serif;
+    color:black;
+    font-size: 25px;
+}
+.nav a{
+    display: flex;
+    gap: 50px;
+    text-decoration: none;
+    color: black;
+}
+
+.nav{
+    display: flex;
+    gap: 50px;
+    font-family: "Montserrat", sans-serif;
+}
+.banner{
+    padding: 20% 5%;
+    margin: 20px 30px;
+    color: white;
+    font-size: 30px;
+    background-image: url("images/1.png");
+    background-size: cover;      
+    background-position: center; 
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+}
+.q{
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    font-size: 38px;
+    margin: 0;
+}
+.pq{
+    font-family: "Great Vibes", cursive;
+    text-align: center;
+    font-size: 120px;
+    color: white;
+    margin: 0;
+}
+.pw{
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    font-size: 38px;
+    color: white;
+    width: 66%;
+    margin: 0;
+
+}
+.zx{
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    font-size: 24px;
+    color: white;
+    margin: 0;
+    position: absolute;
+    left: 10px;
+    bottom:10px;
+}
+.hr-text {
+  display: flex;
+  align-items: center;
+  justify-content:space-around;
+  font-family: "Montserrat", sans-serif;
+  font-size: 120px;
+  padding: 2% 2%;
+  margin: 10px 10px;
+  gap: 60px;
+}
+.hr-text hr {
+  flex: 1;
+  border: none;
+  border-top: 2px solid black;
+}
+.images1{
+    display: flex;
+  gap: 10px;
+  margin: 20px 30px;
+}
+.images1 img{
+  flex:1 ;
+  height: auto;
+  object-fit: cover;
+}
+.images2{
+    display: flex;
+  gap: 10px;
+  margin: 20px 30px;
+}
+.images2 img{
+  flex:1 ;
+  height: auto;
+  object-fit: cover;
+}
+.footer{
+    color: black;
+    font-family: "Montserrat", sans-serif;
+}
